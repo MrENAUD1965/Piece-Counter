@@ -1,0 +1,6 @@
+{
+  "name": "PieceCount AI",
+  "description": "Smart piece and object counting camera powered by real-time machine learning with bounding boxes, category filters, local history, and export tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
